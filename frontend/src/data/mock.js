@@ -76,20 +76,6 @@ export const skills = [
     category: "Analysis",
     proficiency: 95,
     description: "Advanced analytics, pivot tables, and automation"
-  },
-  {
-    id: 5,
-    name: "Python",
-    category: "Programming",
-    proficiency: 85,
-    description: "Data analysis with Pandas, NumPy, and visualization"
-  },
-  {
-    id: 6,
-    name: "Statistics",
-    category: "Analysis",
-    proficiency: 88,
-    description: "Predictive modeling and statistical analysis"
   }
 ];
 
