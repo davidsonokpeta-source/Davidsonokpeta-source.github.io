@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Linkedin, Github, MapPin, Phone } from 'lucide-react';
+import { Mail, Linkedin, Github, MapPin, Phone, BookOpen } from 'lucide-react';
 import { personalInfo } from '../data/mock';
 
 const Footer = () => {
