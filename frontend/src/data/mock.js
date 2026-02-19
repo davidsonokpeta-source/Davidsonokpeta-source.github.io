@@ -5,10 +5,11 @@ export const personalInfo = {
   title: "Senior Data Analyst",
   tagline: "Transforming Raw Data into Actionable Stories",
   description: "With years of experience in tech, I transform raw data into actionable stories that move teams from 'what happened?' to 'what's next?' I specialise in predictive modelling, SQL optimisation, and building dashboards that even non-technical stakeholders can love. Whether I'm uncovering hidden customer trends or streamlining processes to save 20+ hours weekly, my superpower is making data feel less like a puzzle and more like a roadmap.",
-  email: "davidson.okpeta@example.com",
+  email: "Davidsonokpeta@gmail.com",
   linkedin: "https://linkedin.com/in/davidsonokpeta",
   github: "https://github.com/davidsonokpeta",
-  phone: "+44 123 456 7890",
+  phone: "+447907052077",
+  medium: "https://medium.com/@okpetaikhazuangbe",
   location: "London, UK",
   profileImage: "/executive-dave.jpeg"
 };
