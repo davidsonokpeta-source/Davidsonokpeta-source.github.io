@@ -106,6 +106,14 @@ const Hero = () => {
               >
                 <Mail size={20} />
               </a>
+              <a
+                href={personalInfo.medium}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 bg-slate-800 hover:bg-blue-600 text-gray-400 hover:text-white rounded-lg transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/20"
+              >
+                <BookOpen size={20} />
+              </a>
             </div>
           </div>
 
