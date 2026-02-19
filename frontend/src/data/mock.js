@@ -10,7 +10,7 @@ export const personalInfo = {
   github: "https://github.com/davidsonokpeta",
   phone: "+44 123 456 7890",
   location: "London, UK",
-  profileImage: "/api/placeholder/400/400"
+  profileImage: "/executive-dave.jpeg"
 };
 
 export const stats = [
