@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowRight, Download, Linkedin, Github, Mail } from 'lucide-react';
+import { ArrowRight, Download, Linkedin, Github, Mail, BookOpen } from 'lucide-react';
 import { Button } from './ui/button';
 import { personalInfo, stats } from '../data/mock';
 
