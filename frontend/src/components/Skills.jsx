@@ -1,5 +1,5 @@
 import React from 'react';
-import { Database, BarChart3, PieChart, FileSpreadsheet, Code, TrendingUp } from 'lucide-react';
+import { Database, BarChart3, PieChart, FileSpreadsheet } from 'lucide-react';
 import { Card } from './ui/card';
 import { Badge } from './ui/badge';
 import { skills } from '../data/mock';
@@ -8,9 +8,7 @@ const iconMap = {
   SQL: Database,
   Tableau: BarChart3,
   'Power BI': PieChart,
-  Excel: FileSpreadsheet,
-  Python: Code,
-  Statistics: TrendingUp
+  Excel: FileSpreadsheet
 };
 
 const Skills = () => {
